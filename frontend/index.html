@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="box">
+    <h1>Expense Tracker</h1>
+    <input id="title" placeholder="What did you spend on?">
+    <input id="amount" type="number" step="0.01" placeholder="Amount (KES)">
+    <select id="category"></select>
+    <button id="addBtn">Add Expense</button>
+
+    <h2>Total: KES <span id="total">0</span></h2>
+    <ul id="list"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
